@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Epic Store — Design Profissional</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(0,0,0,0.85);
+      backdrop-filter: blur(6px);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      border-bottom: 2px solid red;
+    }
+
+    header img {
+      height: 45px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: red;
+    }
+
+    section {
+      padding: 100px 60px;
+      min-height: 100vh;
+    }
+
+    #home {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+    }
+
+    #home h2 {
+      font-size: 2.8em;
+      margin-bottom: 15px;
+      color: red;
+    }
+
+    #home p {
+      font-size: 1.2em;
+      color: #ccc;
+      max-width: 600px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: red;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      margin-top: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #111;
+      border: 2px solid #222;
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: red;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #fff;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      color: red;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    input, textarea, select {
+      margin: 10px 0;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #1a1a1a;
+      color: #fff;
+    }
+
+    button {
+      background: red;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: white;
+      color: black;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #000;
+      border-top: 2px solid red;
+      color: #ccc;
+    }
+
+    footer a {
+      color: red;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Epic Store Logo">
+    <nav>
+      <a href="#home">Início</a>
+      <a href="#services">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#pedido">Briefing</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Criações Profissionais para sua Marca</h2>
+    <p>Transformamos suas ideias em identidades visuais únicas e marcantes. Seja para logos, banners ou artes personalizadas — aqui o design é levado a sério.</p>
+    <a href="#services" class="btn">Ver Serviços</a>
+  </section>
+
+  <section id="services">
+    <h2>Nossos Serviços</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Criação de Logos</h3>
+        <p>Design exclusivo com base na identidade da sua marca.</p>
+      </div>
+      <div class="card">
+        <h3>Banners & Thumbnails</h3>
+        <p>Artes impactantes para suas redes sociais e canais.</p>
+      </div>
+      <div class="card">
+        <h3>Identidade Visual</h3>
+        <p>Pacote completo de branding para sua empresa ou loja.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+    <p style="text-align:center; color:#aaa;">Adicione suas imagens aqui quando quiser.</p>
+    <div class="grid">
+      <div class="card"><h3>Logos</h3></div>
+      <div class="card"><h3>Banners</h3></div>
+      <div class="card"><h3>Identidades Visuais</h3></div>
+    </div>
+  </section>
+
+  <section id="pedido">
+    <h2>Faça seu Pedido</h2>
+    <form id="contact-form">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <select name="servico" required>
+        <option value="">Selecione o serviço</option>
+        <option value="Logo">Logo</option>
+        <option value="Banner">Banner</option>
+        <option value="Identidade Visual">Identidade Visual</option>
+      </select>
+      <textarea name="descricao" rows="5" placeholder="Descreva o que deseja..." required></textarea>
+      <button type="submit">Enviar Pedido</button>
+    </form>
+  </section>
+
+  <section id="contato">
+    <h2>Meios de Contato</h2>
+    <div style="text-align:center;">
+      <p>📞 <strong>WhatsApp:</strong> <a href="https://wa.me/5561996116114" target="_blank">+55 (61) 99611-6114</a></p>
+      <p>💬 <strong>Discord:</strong> <a href="https://discord.gg/8wj3mrCjYt" target="_blank">discord.gg/8wj3mrCjYt</a></p>
+      <p>📧 <strong>Email:</strong> <a href="mailto:epicstore287@gmail.com">epicstore287@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <span style="color:red;">Epic Store</span> — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- EmailJS Script -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("_tKvDr-eJspPc15rF"); // Substituir depois pela sua chave pública do EmailJS
+    })();
+
+    document.getElementById("contact-form").addEventListener("submit", function(e){
+      e.preventDefault();
+      emailjs.sendForm("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", this)
+        .then(() => {
+          alert("Pedido enviado com sucesso! Entraremos em contato em breve.");
+          this.reset();
+        }, (error) => {
+          alert("Ocorreu um erro ao enviar. Tente novamente.");
+          console.error(error);
+        });
+    });
+  </script>
+</body>
+</html>
